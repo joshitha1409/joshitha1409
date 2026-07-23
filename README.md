@@ -27,8 +27,8 @@
 
 ## Goals for 2026
 
-- Solve 300+ DSA problems
-- Build 10 projects
+- Solve 100+ DSA problems
+- Build projects
 - Contribute to Open Source
 - Crack an internship
 
